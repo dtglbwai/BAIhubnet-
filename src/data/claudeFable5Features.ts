@@ -1,0 +1,17 @@
+export const claudeFable5Features = [
+    { id: 1, title: 'Build a Full App', desc: 'Plan, design, code, test, and ship a complete app.' },
+    { id: 2, title: 'Create & Run AI Agents', desc: 'Agents that plan, execute tasks, and deliver results.' },
+    { id: 3, title: 'Review & Fix Code', desc: 'Find bugs, suggest fixes, and refactor messy code.' },
+    { id: 4, title: 'Write Software Tests', desc: 'Generate unit, integration, and edge-case tests fast.' },
+    { id: 5, title: 'Design to Working Code', desc: 'Upload a screenshot, get clean functional frontend code.' },
+    { id: 6, title: 'Analyze Large PDFs', desc: 'Extract key points, numbers, risks, and action items.' },
+    { id: 7, title: 'Summarize Long Research', desc: 'Compare sources and turn them into clear summaries.' },
+    { id: 8, title: 'Prepare Strategy Documents', desc: 'Build business plans, market strategy, and competitor analysis.' },
+    { id: 9, title: 'Analyze Financial Data', desc: 'Review budgets, forecasts, KPIs, and financial statements.' },
+    { id: 10, title: 'Edit Videos in Claude Code', desc: 'Add motion graphics, transitions, and polish with HyperFrames.' },
+    { id: 11, title: 'Improve Legal Documents', desc: 'Review clauses, compare versions, and flag contract risks.' },
+    { id: 12, title: 'Build Dashboards & Analytics', desc: 'Write SQL, Python, and KPI logic for data pipelines.' },
+    { id: 13, title: 'Create Training Materials', desc: 'Build course outlines, onboarding guides, and lesson plans.' },
+    { id: 14, title: 'Run Multi-Step Projects', desc: 'Break big goals into stages and deliver final output.' },
+    { id: 15, title: 'Build Premium Websites', desc: 'Combine ChatGPT Image, Seedance, and Claude Code to build sites.' },
+];

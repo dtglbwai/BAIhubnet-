@@ -1,0 +1,14 @@
+export type View = 
+    | 'dashboard' | 'kling' | 'gamma' | 'rork' | 'comic' | 'steve' | 'timesfm' | 'lab' | 'studio' | 'kimi' | 'education_lab' | 'ai_long_video' | 'aws_concepts' | 'free_ad_copy' | 'genspark_lab' | 'ai_anatomy_lab' | 'ai_battle_lab' | 'mcp_connector_lab' | 'agentic_roadmap_lab' | 'ai_tools_hub' | 'ai_terms_lab' | 'bancs_core_lab' | 'productivity_tools_hub' | 'ai_use_cases_lab' | 'ai_comparisons_lab' | 'claude_fable_5_lab' | 'ai_guardrails_lab' | 'ai_factory_stack_lab' | 'three_levels_of_claude_lab' | 'notebook_lm_lab' | 'rag_evolution_lab'
+    | 'settings' | 'vault' | 'typography' | 'calligraphy' | 'soundography' 
+    | 'iconography' | 'pictography' | 'visualography' | 'epigraphy' | 'artography'
+    | 'quantum' | 'architect' | 'ops' | 'compliance' | 'syntax' | 'glm' | 'project' | 'apollo' | 'neural' | 'atlassian' | 'aazurix'
+    | 'mahan_hub' | 'palomas_hub' | 'preethi_devops_hub' | 'arucode_hub' | 'aigeek_advisor_hub' | 'sk_techdev_hub' | 'skillwyn_hub' | 'mariah_brunner_hub' | 'medvi_ai_hub' | 'public_apis_hub' | 'sanskar_prajapati_hub' | 'excelwithak_hub' | 'toru_hub' | 'claude_hub' | 'claude_learning_hub' | 'gemini_hub' | 'deepseek_hub' | 'hynx' | 'happy_horse' | 'astrology_ai_lab' | 'resource_boy' | 'productivity_lab' | 'marketing_lab' | 'chatgpt_lab' | 'ads_lab' | 'truemed_lab' | 'github_segments' | 'gov_ai_lab' | 'automation_hub' | 'legal_ai_lab' | 'medical_ai_lab' | 'pharmacy_lab' | 'automobile_lab' | 'computer_science_lab' | 'electronics_lab' | 'astronomy_lab' | 'bitwarden_lab' | 'dupdub_lab' | 'n8n_lab' | 'zoho_lab' | 'ai_hub' | 'ai_blueprint_lab' | 'india_ai_lab' | 'assistive_ai_lab' | 'stock_pilot' | 'broadcom_ai' | 'bharat_cloud_ai' | 'sakana_ai' | 'global_ai' | 'travolop' | 'job_automation_lab' | 'google_agentic_ai' | 'truefintrade' | 'august_ai_pharmacy' | 'cyber_security_lab' | 'hardware_firmware_lab' | 'terminal_console' | 'eleven_labs' | 'force_hub' | 'agent_console' | 'torlink' | 'anupam_techie' | 'parker_leadgen' | 'shadow_broker_vault' | 'uid_generator' | 'token_reducer' | 'architecture_lab' | 'primary_dashboard' | 'networking_hub' | 'analytics_console' | 'code_tools_hub' | 'poe_hub' | 'agentic_dashboard' | 'video_creation_hub' | 'geoaxis_lab' | 'aidiva_lab' | 'erpnext_hub' | 'pramod_testing_hub' | 'affinity_studio_hub' | 'masterclass_hub' | 'vertex_agent_console' | 'youtube_channel_viewer' | 'last30days' | 'vidrush' | 'lamaxai' | 'aimastery' | 'solset_crm' | 'niyitech' | 'visionary_cuts' | 'bharat_cloud_ai_grid' | 'claude_agentic_os' | 'softr' | 'ai_automation_lab' | 'ai_resource_hub' | 'master_console' | 'youtube_automation_lab' | 'hardware_specs' | 'wifi_sensing_lab' | 'httpsms_gateway_lab' | 'glm5_engine' | 'pillooai' | 'vpnguider_lab' | 'omniroute_lab' | 'higgsfield_ai_lab' | 'ytspeedrun_lab';
+
+export interface Contact {
+    id: string;
+    name: string;
+    email: string;
+    company: string;
+    status: 'lead' | 'customer' | 'prospect';
+}

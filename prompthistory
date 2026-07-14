@@ -1,0 +1,50 @@
+# Prompt History
+
+## 2026-07-03 SOP: Execution Lifecycle
+Before taking any action, adhere to this execution cycle:
+1. **Read & Understand**: Thoroughly read instructions, understanding the ultimate goal.
+2. **Analyze**: Assess feasibility, security impact, and project compatibility.
+3. **Plan**: Devise a comprehensive, professional plan.
+4. **Execute**: Implement the plan.
+5. **Confirm**: Verify achievement of the specified goal.
+6. **Validate**: Check for errors (re-execute if needed) and test the final result.
+
+## 2026-07-03 SOP: Integration of jaisidehustles Features
+For any features, functions, or tools originating from `jaisidehustles`, adhere to this SOP:
+1. **Analysis**: Assess the feature/tool functionality.
+2. **Structural Mapping**: Map functionality to one of the 5 project pillars (`src/`, `src/db/`, `src/services/automation/`, `server/routes/`, `src/lib/core/`).
+3. **Integration**: Implement modularly within the designated pillar.
+4. **Dashboard Access**: Register ONLY in the `PrimaryDashboard` or existing relevant hub; do NOT create a new "jaisidehustles" hub.
+5. **Standards**: Ensure strict adherence to modular, secure, and logged industry standards for AI automation.
+
+- **Integration**: Added `AffinityStudioHub` to manage creative asset workflows and project design tooling.
+- **Integration**: Added `YouTubeChannelViewer` as a view component to manage channel content stream integration.
+
+## 2026-07-03 SOP: Major Project Structure & Primary Access
+The project adheres to the following 5 major structures:
+1. **Project Repository (`src/`)**: Organized by functionality (`components/`, `views/`, `lib/`, `db/`, `services/`).
+2. **Data Centre (`src/db/`)**: Firestore schema and access patterns.
+3. **Automation Process (`src/services/automation/`)**: Core automation logic and task orchestration.
+4. **Workflow System (`server/routes/`)**: API orchestration and multi-step workflows.
+5. **Command Execution (`src/lib/core/`)**: Low-level system commands and execution environment.
+
+**Mandatory Directive**: 
+- All new features, functions, and tools MUST be integrated into this existing 5-part structure. 
+- The **Vertex AI Console** is the primary dashboard for accessing all tools and functions. Do NOT create new, independent hubs.
+- Adhere strictly to industry standards for AI automation and workflow execution (modular, secure, logged).
+
+## 2026-07-02
+- User requested to remember all instructions in this file for reference or reverting.
+- User requested to stop creating a new "hub" view for every entity/YouTuber they ask about.
+- User requested features from "Career with Harish" to be implemented without a new hub. Plan: Integrate into Skillwyn Hub.
+- User requested features from "Infinite Minds AI" to be implemented without a new hub. Plan: Integrate into Skillwyn Hub.
+- User requested features from "AI with Ankit" to be implemented without a new hub. Plan: Integrate into Skillwyn Hub.
+
+---
+## Previous Actions Summary
+- Created "Skillwyn Hub"
+- Created "Mariah Brunner AI Hub"
+- Created "Medvi AI Hub"
+- Created "Public APIs Hub"
+- Created "Sanskar Prajapati Hub"
+- Created "Excelwithak Hub"

@@ -1,0 +1,20 @@
+{
+  "entities": {
+    "RoadmapProgress": {
+      "title": "RoadmapProgress",
+      "description": "User's progress on the Agentic AI Roadmap",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "checkedItems": { "type": "array", "items": { "type": "string" } }
+      },
+      "required": ["userId", "checkedItems"]
+    }
+  },
+  "firestore": {
+    "/roadmap_progress/{userId}": {
+      "schema": "RoadmapProgress",
+      "description": "User's roadmap progress"
+    }
+  }
+}

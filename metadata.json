@@ -1,0 +1,6 @@
+{
+  "name": "BAI HUBNET",
+  "description": "Unified creative operating system and repository hub integrating Kimi K2.7 AI reasoning, Gamma semantic architecture, Design Studio prototyping, and persistent cloud-synced DevOps utilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
