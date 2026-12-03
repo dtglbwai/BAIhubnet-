@@ -43,6 +43,7 @@ import NeuralStudio from './views/NeuralStudio';
 import AtlassianHub from './views/AtlassianHub';
 import AazurixLab from './views/AazurixLab';
 import ClaudeHub from './views/ClaudeHub';
+import ClaudeShipLab from './views/ClaudeShipLab';
 import ClaudeLearningHub from './views/ClaudeLearningHub';
 import GeminiHub from './views/GeminiHub';
 import DeepSeekHub from './views/DeepSeekHub';
@@ -637,6 +638,7 @@ const App: React.FC = () => {
         'ai_factory_stack_lab': <AIFactoryStackLab />,
         'three_levels_of_claude_lab': <ThreeLevelsOfClaudeLab />,
         'rag_evolution_lab': <RAGEvolutionLab />,
+        'claude_ship': <ClaudeShipLab />,
         'notebook_lm_lab': <NotebookLMLab />,
         'agentic_roadmap_lab': <AgenticRoadmapLab />,
         'terminal_console': <TerminalConsole />,
