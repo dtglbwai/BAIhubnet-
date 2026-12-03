@@ -1,4 +1,4 @@
-import { Layers, Smartphone, Wifi, Cpu, Video, Bot, Sparkles, Flag, Fish, Workflow, Zap, Fingerprint, Users, User, Link2, Globe, Wrench, History, Youtube, Layout, ShieldAlert, Shield, Terminal, Atom, Code2, TrendingUp, Briefcase, Scissors, Table, Brain, Microchip, Cloud, Rocket, GraduationCap } from 'lucide-react';
+import { Layers, Smartphone, Wifi, Cpu, Video, Bot, Sparkles, Flag, Fish, Workflow, Zap, Fingerprint, Users, User, Link2, Globe, Wrench, History, Youtube, Layout, ShieldAlert, Shield, Terminal, Atom, Code2, TrendingUp, Briefcase, Scissors, Table, Brain, Microchip, Cloud, Rocket, GraduationCap, Network } from 'lucide-react';
 
 export const segments = [
     {
@@ -46,6 +46,7 @@ export const segments = [
             { id: 'code_tools_hub', label: 'Code Tools Hub', icon: Code2, color: 'bg-indigo-700', desc: 'Developer Utils' },
             { id: 'claude_ship', label: 'Claude Ship', icon: Rocket, color: 'bg-indigo-600', desc: 'Gated code releases' },
             { id: 'ai_engineering_roadmap', label: 'AI Roadmap', icon: GraduationCap, color: 'bg-violet-600', desc: '18-step learning path' },
+            { id: 'system_design_roadmap', label: 'System Design', icon: Network, color: 'bg-sky-600', desc: '21-step system design path' },
             { id: 'assistive_ai_lab', label: 'Assistive AI Lab', icon: Users, color: 'bg-emerald-600', desc: 'Human-AI Pair' },
             { id: 'last30days', label: 'Last 30 Days', icon: History, color: 'bg-indigo-600', desc: 'Grounded Research' },
             { id: 'vidrush', label: 'Vidrush AI', icon: Video, color: 'bg-violet-600', desc: 'Video Gen' },

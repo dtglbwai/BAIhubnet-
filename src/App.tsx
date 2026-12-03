@@ -45,6 +45,7 @@ import AazurixLab from './views/AazurixLab';
 import ClaudeHub from './views/ClaudeHub';
 import ClaudeShipLab from './views/ClaudeShipLab';
 import AIEngineeringRoadmap from './views/AIEngineeringRoadmap';
+import SystemDesignRoadmap from './views/SystemDesignRoadmap';
 import ClaudeLearningHub from './views/ClaudeLearningHub';
 import GeminiHub from './views/GeminiHub';
 import DeepSeekHub from './views/DeepSeekHub';
@@ -641,6 +642,7 @@ const App: React.FC = () => {
         'rag_evolution_lab': <RAGEvolutionLab />,
         'claude_ship': <ClaudeShipLab />,
         'ai_engineering_roadmap': <AIEngineeringRoadmap />,
+        'system_design_roadmap': <SystemDesignRoadmap />,
         'notebook_lm_lab': <NotebookLMLab />,
         'agentic_roadmap_lab': <AgenticRoadmapLab />,
         'terminal_console': <TerminalConsole />,

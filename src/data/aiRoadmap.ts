@@ -1,11 +1,7 @@
 // AI Engineering Roadmap: 18 sequential steps, each with its topics.
 // Order matters: each step builds on the ones before it.
 
-export type RoadmapSection = {
-    id: string;
-    title: string;
-    topics: string[];
-};
+import { RoadmapSection } from './roadmap';
 
 export const AI_ROADMAP: RoadmapSection[] = [
     {
