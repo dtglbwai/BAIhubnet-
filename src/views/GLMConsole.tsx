@@ -39,7 +39,7 @@ const GLMConsole: React.FC = () => {
         if (!userInput.trim() && !typeOverride) return;
         
         const content = userInput || (typeOverride === 'docs' ? 'Analyzing uploaded document: blueprint_v2.pdf' : 'Activating ' + typeOverride + ' module...');
-        const newMessages = [...messages, { role: 'user', type: 'text', content }];
+        const newMessages: GLMMessage[] = [...messages, { role: 'user', type: 'text', content }];
         setMessages(newMessages);
         setInput('');
         setIsProcessing(true);

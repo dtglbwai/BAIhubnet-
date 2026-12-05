@@ -6,6 +6,7 @@ import {
     Zap, Activity, Search, BookOpen,
     ArrowRight, Share2, Play, RefreshCcw
 } from 'lucide-react';
+import { Globe } from 'lucide-react';
 
 interface ResearchPaper {
     id: string;

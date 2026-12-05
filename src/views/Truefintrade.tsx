@@ -11,6 +11,7 @@ import {
     XAxis, YAxis, CartesianGrid, 
     Tooltip, ResponsiveContainer, AreaChart, Area 
 } from 'recharts';
+import { Settings } from 'lucide-react';
 
 const mockChartData = Array.from({ length: 20 }, (_, i) => ({
     time: `${i}:00`,

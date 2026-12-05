@@ -291,8 +291,8 @@ const KimiConsole: React.FC = () => {
                                                 <Markdown 
                                                     remarkPlugins={[remarkGfm]}
                                                     components={{
-                                                        code(props: { children?: React.ReactNode; className?: string; [key: string]: unknown }) {
-                                                            const { children, className, ...rest } = props;
+                                                        code(props: React.ComponentPropsWithoutRef<'code'>) {
+                                                            const { children, className } = props;
                                                             const match = /language-(\w+)/.exec(className || '');
                                                             return match ? (
                                                                 <div className="rounded-2xl overflow-hidden my-6 shadow-2xl border border-white/10">
@@ -305,13 +305,12 @@ const KimiConsole: React.FC = () => {
                                                                         language={match[1]}
                                                                         PreTag="div"
                                                                         customStyle={{ margin: 0, padding: '1.5rem', fontSize: '12px' }}
-                                                                        {...rest}
-                                                                    >
+                                                                                                                                            >
                                                                         {String(children).replace(/\n$/, '')}
                                                                     </SyntaxHighlighter>
                                                                 </div>
                                                             ) : (
-                                                                <code className={`${className} bg-slate-100 px-1 py-0.5 rounded text-indigo-600 font-bold`} {...rest}>
+                                                                <code className={`${className} bg-slate-100 px-1 py-0.5 rounded text-indigo-600 font-bold`}>
                                                                     {children}
                                                                 </code>
                                                             );

@@ -42,6 +42,7 @@ import {
     Smartphone
 } from 'lucide-react';
 import { View } from '../types';
+import { Layers, Wifi, Scissors, Table, Play, Copy, Target, LayoutGrid, Network, Database, BookOpen, BookOpenText, CheckCircle, Link } from 'lucide-react';
 
 interface DashboardProps {
     setView: (view: View) => void;

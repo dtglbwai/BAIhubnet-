@@ -69,7 +69,7 @@ const UIDGenerator: React.FC = () => {
         if (idType === 'nanoid') {
             const newID = nanoid(len);
             setCurrentID(newID);
-            setHistory(prev => [{ id: newID, type: 'nanoid', timestamp: Date.now() }, ...prev].slice(0, 50));
+            setHistory(prev => [{ id: newID, type: 'nanoid' as const, timestamp: Date.now() }, ...prev].slice(0, 50));
         }
     };
 

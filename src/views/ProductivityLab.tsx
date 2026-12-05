@@ -6,6 +6,7 @@ import {
     ArrowRight, ChevronRight, Settings, Bell,
     Layout, Cpu, Target
 } from 'lucide-react';
+import { Coffee } from 'lucide-react';
 
 interface ProductivityTool {
     id: string;

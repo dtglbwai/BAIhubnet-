@@ -8,6 +8,7 @@ import {
     Layers, Microchip, Binary, 
     Database, Radio, Wifi
 } from 'lucide-react';
+import { Settings } from 'lucide-react';
 
 interface HardwareProfile {
     id: string;

@@ -20,6 +20,7 @@ const SyntaxIDE: React.FC = () => {
     const [isComposerOpen, setIsComposerOpen] = useState(true);
     const [isGenerating, setIsGenerating] = useState(false);
     const [composerInput, setComposerInput] = useState('');
+    const [diffLines, setDiffLines] = useState<number[]>([]);
     const [diffMode, setDiffMode] = useState<boolean>(false);
     const [editorMode, setEditorMode] = useState<'code' | 'preview' | 'review'>('code');
 

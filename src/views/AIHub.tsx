@@ -3,6 +3,7 @@ import {
     Bot, Zap, Brain, Cpu, Code2, Sparkles, 
     FileText, Calendar, Package, TrendingUp, Users, DollarSign, Briefcase, ShieldCheck, Terminal, Palette
 } from 'lucide-react';
+import { MessageSquare } from 'lucide-react';
 
 // Consolidated Components
 const FeatureCard: React.FC<{ name: string, description: string, color: string, endpoint?: string, payload?: Record<string, unknown> }> = ({ name, description, color, endpoint, payload }) => {

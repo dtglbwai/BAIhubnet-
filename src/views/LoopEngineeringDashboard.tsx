@@ -4,7 +4,7 @@ import { collection, doc, setDoc, onSnapshot, query, orderBy } from 'firebase/fi
 import { db } from '../lib/firebase';
 
 const LoopEngineeringDashboard: React.FC = () => {
-    const [stateMemory, setStateMemory] = useState<any[]>([]);
+    const [stateMemory, setStateMemory] = useState<{ id: string; type?: string; content?: string }[]>([]);
     const [draft, setDraft] = useState('');
 
     useEffect(() => {

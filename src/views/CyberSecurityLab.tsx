@@ -8,6 +8,7 @@ import {
     Database, Zap, UserCheck,
     BarChart3, FileSearch
 } from 'lucide-react';
+import { ArrowUpRight } from 'lucide-react';
 
 const CyberSecurityLab: React.FC = () => {
     const [activeTab, setActiveTab] = useState<'simulations' | 'standards' | 'vulnerabilities' | 'auditing'>('simulations');

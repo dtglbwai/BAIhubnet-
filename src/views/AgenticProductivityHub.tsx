@@ -7,6 +7,7 @@ import { ZeroTouchAgent } from '../components/ZeroTouchAgent';
 import { PromptEngineerToolkit } from '../components/PromptEngineerToolkit';
 import { MiniMindTrainingDashboard } from '../components/MiniMindTrainingDashboard';
 import { KarpathyNeuralLab } from '../components/KarpathyNeuralLab';
+import { useAuth } from '../context/AuthContext';
 
 export const AgenticProductivityHub = () => {
     const [transcript, setTranscript] = useState([
@@ -14,21 +15,25 @@ export const AgenticProductivityHub = () => {
         { id: 2, speaker: 'Guest', text: 'Hi, I am excited to be here and talk about AI automation!' },
     ]);
     const [isRecording, setIsRecording] = useState(false);
-    const userId = 'demo_user'; 
+    const { user } = useAuth();
+    const userId = user?.uid ?? null;
 
     useEffect(() => {
+        if (!userId) return;
         fetch('/api/memory/get', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ userId })
         })
-        .then(res => res.json());
-    }, []);
+        .then(res => res.json())
+        .catch(err => console.error('Memory load failed:', err));
+    }, [userId]);
 
     const generateQuestion = async () => {
         const text = 'That sounds fascinating! Could you tell us more about the specific workflows you are automating?';
         setTranscript(prev => [...prev, { id: prev.length + 1, speaker: 'AI Host', text }]);
         
+        if (!userId) return;
         await fetch('/api/memory/save', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },

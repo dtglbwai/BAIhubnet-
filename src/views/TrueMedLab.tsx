@@ -6,6 +6,7 @@ import {
     ArrowRight, HeartPulse, Microscope,
     Smartphone, Globe, ShieldCheck, Zap
 } from 'lucide-react';
+import { Star } from 'lucide-react';
 
 interface HealthTool {
     id: string;

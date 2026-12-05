@@ -4,7 +4,7 @@ import { logInteraction } from '../lib/logService';
 
 const AgenticDashboard: React.FC = () => {
     const [task, setTask] = useState('');
-    const [response, setResponse] = useState<Record<string, unknown> | null>(null);
+    const [response, setResponse] = useState<{ thought?: string; plan?: unknown; autonomousResponse?: string } | null>(null);
     const [loading, setLoading] = useState(false);
 
     const recipes = [

@@ -9,6 +9,7 @@ import {
     Clock, CheckCircle2,
     AlertCircle, Microscope
 } from 'lucide-react';
+import { RefreshCcw, Target } from 'lucide-react';
 
 const AugustAIPharmacy: React.FC = () => {
     const [activeTab, setActiveTab] = useState<'consult' | 'pharmacy' | 'records' | 'settings'>('consult');

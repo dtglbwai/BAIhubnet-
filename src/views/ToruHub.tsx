@@ -9,6 +9,7 @@ import {
     Calendar as CalendarIcon, 
     CheckCircle2
 } from 'lucide-react';
+import { MoreVertical, Hash } from 'lucide-react';
 
 interface ChatMessage {
     id: string;

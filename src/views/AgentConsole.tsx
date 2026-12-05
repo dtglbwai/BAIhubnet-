@@ -3,7 +3,7 @@ import { Brain, Zap, Send } from 'lucide-react';
 
 const AgentConsole: React.FC = () => {
     const [task, setTask] = useState('');
-    const [result, setResult] = useState<Record<string, unknown> | null>(null);
+    const [result, setResult] = useState<{ thought?: string; plan?: string[]; autonomousResponse?: string } | null>(null);
     const [loading, setLoading] = useState(false);
 
     const handleExecute = async () => {
