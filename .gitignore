@@ -1,0 +1,12 @@
+# dependencies and build output
+node_modules/
+dist/
+
+# secrets: keep only .env.example in git
+.env
+.env.*
+!.env.example
+
+# logs and editor noise
+*.log
+.DS_Store
