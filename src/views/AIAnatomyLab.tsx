@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Brain, BookOpen, Hand, Network, ChevronRight } from 'lucide-react';
+import { Brain, BookOpen, Hand, Network } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 
 const anatomyData = [

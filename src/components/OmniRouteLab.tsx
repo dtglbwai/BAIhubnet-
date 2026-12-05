@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Cpu, RefreshCw, Layers, Shield, Plus, Trash2 } from 'lucide-react';
 
 export const OmniRouteLab = () => {
-  const [activeProvider, setActiveProvider] = useState("Claude 3.5 Sonnet");
+  const [activeProvider] = useState("Claude 3.5 Sonnet");
   const [providers, setProviders] = useState([
       { id: 1, name: "Claude 3.5 Sonnet", weight: 60 },
       { id: 2, name: "Gemini 1.5 Pro", weight: 40 },

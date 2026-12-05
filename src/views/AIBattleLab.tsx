@@ -1,5 +1,5 @@
 import React from 'react';
-import { Target, Search, Code, Palette, Clock, Check } from 'lucide-react';
+import { Target, Search, Code, Palette, Clock } from 'lucide-react';
 
 const AIBattleLab: React.FC = () => {
     const data = [

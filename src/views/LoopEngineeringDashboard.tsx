@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Bot, GitBranch, Cpu, Zap, Database, CheckCircle, Clock, Search, Link2 } from 'lucide-react';
+import { Bot, Cpu, Database, CheckCircle, Search, Link2 } from 'lucide-react';
 import { collection, doc, setDoc, onSnapshot, query, orderBy } from 'firebase/firestore';
 import { db } from '../lib/firebase';
 

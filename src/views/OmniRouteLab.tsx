@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
-import { Router, Key, Database, RefreshCw, BarChart } from 'lucide-react';
+import { Router } from 'lucide-react';
 
 const OmniRouteLab: React.FC = () => {
-    const [providers, setProviders] = useState([
+    const [providers] = useState([
         { name: 'Gemini', status: 'Connected', usage: '150M' },
         { name: 'Claude', status: 'Connected', usage: '200M' },
         { name: 'DeepSeek', status: 'Disconnected', usage: '0' },

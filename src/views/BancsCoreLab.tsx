@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
 import Layout from '../components/Layout';
 import { Briefcase, ArrowRightLeft, History, ShieldCheck } from 'lucide-react';
-import { motion } from 'motion/react';
 
 const BancsCoreLab: React.FC = () => {
     const [balance, setBalance] = useState(12500.50);

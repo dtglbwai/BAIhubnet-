@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Send, AlertTriangle, ExternalLink, Bot, CheckCircle } from 'lucide-react';
+import { Send, AlertTriangle, ExternalLink, CheckCircle } from 'lucide-react';
 
 const DmAutomationHub: React.FC = () => {
     const [status, setStatus] = useState<'idle' | 'running' | 'failed' | 'success'>('idle');

@@ -1,5 +1,4 @@
 import React, { useState } from 'react';
-import { BookOpen, Cpu, CheckCircle } from 'lucide-react';
 
 const pythonRoadmap = [
     { step: 1, title: "Set Up Your Workspace", learn: ["Run Python code", "Import datasets", "Use notebook cells"], resource: "Google Colab", practice: "Calculate total and average sales." },

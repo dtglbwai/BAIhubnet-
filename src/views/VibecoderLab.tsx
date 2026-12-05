@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Sparkles, Brain, Bot, Zap } from 'lucide-react';
+import { Sparkles, Bot, Zap } from 'lucide-react';
 
 const VibecoderLab: React.FC = () => {
     const [goal, setGoal] = useState('');

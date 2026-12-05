@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Plus, Link, Trash2, Server } from 'lucide-react';
+import { Plus, Trash2, Server } from 'lucide-react';
 import { motion } from 'motion/react';
 
 interface Connector {

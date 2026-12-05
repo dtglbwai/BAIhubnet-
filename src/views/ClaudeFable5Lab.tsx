@@ -2,7 +2,6 @@ import React from 'react';
 import { claudeFable5Features } from '../data/claudeFable5Features';
 import Layout from '../components/Layout';
 import { motion } from 'motion/react';
-import { Zap } from 'lucide-react';
 
 const ClaudeFable5Lab: React.FC = () => {
     return (

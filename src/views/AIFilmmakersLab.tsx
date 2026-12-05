@@ -1,5 +1,5 @@
 import React from 'react';
-import { Film, Zap, Camera, Bot } from 'lucide-react';
+import { Camera, Bot } from 'lucide-react';
 
 const AIFilmmakersLab: React.FC = () => (
     <div className="p-6 space-y-6">

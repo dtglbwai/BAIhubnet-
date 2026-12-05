@@ -37,7 +37,18 @@ async function startServer() {
     const PORT = 3000;
 
     app.use(cors());
-    app.use(express.json());
+    // Larger limit: Vertex attachments arrive as base64 inside the JSON body.
+    app.use(express.json({ limit: '25mb' }));
+
+    // Health check: reports which optional services are configured. Never returns secrets.
+    app.get('/api/health', (_req, res) => {
+        res.json({
+            ok: true,
+            geminiConfigured: Boolean(GEMINI_API_KEY),
+            elevenLabsConfigured: Boolean(ELEVENLABS_API_KEY),
+            uptimeSeconds: Math.round(process.uptime()),
+        });
+    });
 
     // --- AGENT API ROUTE ---
     app.post("/api/agent", async (req, res) => {
@@ -982,6 +993,26 @@ Aesthetics: Professional, highly technical, and decisive.`],
             console.error('Aimastery suggestion error:', err);
             res.status(500).json({ error: err instanceof Error ? err.message : 'Unknown error' });
         }
+    });
+
+    // Unknown API routes get a JSON 404 instead of falling through to the SPA page.
+    app.use('/api', (req, res) => {
+        res.status(404).json({ error: `Unknown API route: ${req.method} ${req.originalUrl}` });
+    });
+
+    // Central error handler: malformed JSON and oversized bodies get clean 4xx responses.
+    app.use((err: unknown, _req: express.Request, res: express.Response, next: express.NextFunction) => {
+        // Express only treats a 4-argument function as an error handler; `next` must stay in the signature.
+        if (res.headersSent) return next(err);
+        const e = err as { type?: string; status?: number; message?: string };
+        if (e?.type === 'entity.parse.failed') {
+            return res.status(400).json({ error: 'Request body is not valid JSON' });
+        }
+        if (e?.type === 'entity.too.large') {
+            return res.status(413).json({ error: 'Request body is too large' });
+        }
+        console.error('Unhandled server error:', err);
+        res.status(e?.status ?? 500).json({ error: 'Internal server error' });
     });
 
     app.listen(PORT, '0.0.0.0', () => {

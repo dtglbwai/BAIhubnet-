@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Palette, Box, Layers, LayoutDashboard, Terminal } from 'lucide-react';
+import { Terminal } from 'lucide-react';
 
 const SecretCodesLab: React.FC = () => {
     const [command, setCommand] = useState('');
