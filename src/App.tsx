@@ -752,7 +752,6 @@ const App: React.FC = () => {
         'wifi_sensing_lab': <WiFiSensingLab />,
         'httpsms_gateway_lab': <HttpSmsGatewayLab />,
         'glm5_engine': <GLM5Engine />,
-        'notebook_lm_lab': <NotebookLMLab />,
         'agentic_productivity_hub': <AgenticProductivityHub />,
         'ai_stack_lab': <AIStackLab />
     };
