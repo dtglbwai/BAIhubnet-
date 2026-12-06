@@ -1,6 +1,6 @@
 import { Layers, Smartphone, Wifi, Cpu, Video, Bot, Sparkles, Flag, Fish, Workflow, Zap, Fingerprint, Users, User, Link2, Globe, Wrench, History, Youtube, Layout, ShieldAlert, Shield, Terminal, Atom, Code2, TrendingUp, Briefcase, Scissors, Table, Brain, Microchip, Cloud, Rocket, GraduationCap, Network } from 'lucide-react';
 
-export const segments = [
+export const allSegments = [
     {
         title: 'Core Intelligence & Agents',
         id: 'intelligence',
@@ -95,3 +95,19 @@ export const segments = [
         ]
     }
 ];
+
+// Consolidation: these labs duplicate or stub another lab. They are hidden from the
+// sidebar only. Their views and routes stay in App.tsx, so direct links keep working.
+export const SIDEBAR_HIDDEN_IDS = new Set<string>([
+    'vertex_agent_console', // folded into Vertex AI Agent (google_agentic_ai)
+    'lamaxai',              // folded into AImastery Lab
+    'bharat_cloud_ai_grid', // folded into Bharat AI Lab (india_ai_lab)
+    'hardware_specs',       // folded into Hardware Lab (hardware_firmware_lab)
+    'glm5_engine',          // 9-line stub, folded into GLM Console (glm)
+]);
+
+// What the sidebar renders. Same shape as before, minus the hidden entries.
+export const segments = allSegments.map(segment => ({
+    ...segment,
+    items: segment.items.filter(item => !SIDEBAR_HIDDEN_IDS.has(item.id)),
+}));
