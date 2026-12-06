@@ -10,3 +10,8 @@ dist/
 # logs and editor noise
 *.log
 .DS_Store
+
+# ESP-IDF build output and generated config
+firmware/**/build/
+firmware/**/sdkconfig
+firmware/**/sdkconfig.old

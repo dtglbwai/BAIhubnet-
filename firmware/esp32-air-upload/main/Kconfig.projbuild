@@ -1,0 +1,21 @@
+menu "Air Upload Configuration"
+
+    config AIR_WIFI_SSID
+        string "WiFi SSID"
+        default "your-ssid"
+        help
+            Network the board joins to receive uploads.
+
+    config AIR_WIFI_PASSWORD
+        string "WiFi password"
+        default "your-password"
+
+    config AIR_ROLLBACK_TIMEOUT_S
+        int "Seconds to reach WiFi before a new firmware rolls back"
+        default 60
+        range 10 600
+        help
+            After a boot into a freshly uploaded image, the board must connect
+            to WiFi within this time, or it reverts to the previous image.
+
+endmenu
