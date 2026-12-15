@@ -18,3 +18,5 @@ firmware/**/sdkconfig.old
 
 # BLA hardening staging output (opt-in: npm run harden:apply)
 .bla-hardened/
+# BLA per-project random seed (generated)
+.blarc
