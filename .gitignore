@@ -20,3 +20,6 @@ firmware/**/sdkconfig.old
 .bla-hardened/
 # BLA per-project random seed (generated)
 .blarc
+
+# Antigravity sidecar virtualenv
+antigravity-service/.venv/

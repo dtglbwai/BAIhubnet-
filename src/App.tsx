@@ -34,6 +34,8 @@ import ClaudeShipLab from './views/ClaudeShipLab';
 import AIEngineeringRoadmap from './views/AIEngineeringRoadmap';
 import FPSStatementGenerator from './views/FPSStatementGenerator';
 import IDroidGuide from './views/IDroidGuide';
+import AntigravityLab from './views/AntigravityLab';
+import HermesLab from './views/HermesLab';
 import SystemDesignRoadmap from './views/SystemDesignRoadmap';
 import ClaudeLearningHub from './views/ClaudeLearningHub';
 import GeminiHub from './views/GeminiHub';
@@ -635,6 +637,8 @@ const App: React.FC = () => {
         'system_design_roadmap': <SystemDesignRoadmap />,
         'fps_statement_generator': <FPSStatementGenerator />,
         'idroid_guide': <IDroidGuide />,
+        'antigravity_lab': <AntigravityLab />,
+        'hermes_lab': <HermesLab />,
         'notebook_lm_lab': <NotebookLMLab />,
         'agentic_roadmap_lab': <AgenticRoadmapLab />,
         'terminal_console': <TerminalConsole />,

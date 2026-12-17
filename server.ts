@@ -2,6 +2,7 @@ import express from 'express';
 import cors from 'cors';
 import { GoogleGenAI, Type } from '@google/genai';
 import path from 'path';
+import { execFile } from 'child_process';
 import { ElevenLabsClient } from "elevenlabs";
 import { ChatGoogleGenerativeAI } from "@langchain/google-genai";
 import { ChatPromptTemplate } from "@langchain/core/prompts";
@@ -600,6 +601,42 @@ Aesthetics: Professional, highly technical, and decisive.`],
     });
 
     // Vite middleware setup
+
+    // Antigravity agent: one turn through the Python SDK in antigravity-service/.
+    // The prompt is sent to the script on stdin; it is never placed in a shell command.
+    app.post('/api/antigravity/run', (req, res) => {
+        const { prompt, system_instructions } = req.body ?? {};
+        if (typeof prompt !== 'string' || !prompt.trim()) return res.status(400).json({ error: 'prompt is required' });
+        if (prompt.length > 8000) return res.status(400).json({ error: 'prompt is over 8000 characters' });
+        if (system_instructions !== undefined && typeof system_instructions !== 'string') {
+            return res.status(400).json({ error: 'system_instructions must be a string' });
+        }
+        const python = process.env.ANTIGRAVITY_PYTHON || 'python3';
+        const script = path.join(process.cwd(), 'antigravity-service', 'run_agent.py');
+        const child = execFile(python, [script], { timeout: 120000, maxBuffer: 1024 * 1024 }, (err, stdout) => {
+            let out: { ok?: boolean; text?: string; error?: string } = {};
+            try { out = JSON.parse(String(stdout).trim().split('\n').pop() || '{}'); } catch { /* handled below */ }
+            if (out.ok && typeof out.text === 'string') return res.json({ text: out.text });
+            if (err && (err as NodeJS.ErrnoException).code === 'ENOENT') {
+                return res.status(500).json({ error: `Python not found (${python}). Set ANTIGRAVITY_PYTHON to the venv's python.` });
+            }
+            if (err && (err as { killed?: boolean }).killed) return res.status(504).json({ error: 'Agent timed out after 120 seconds' });
+            return res.status(500).json({ error: out.error || 'Antigravity run failed' });
+        });
+        child.stdin?.end(JSON.stringify({ prompt, system_instructions: system_instructions ?? '' }));
+    });
+
+    // Hermes Agent: reports whether the `hermes` CLI is on the server's PATH.
+    // Hermes has no documented programmatic API, so this route does not send prompts to it.
+    app.get('/api/hermes/status', (_req, res) => {
+        execFile('hermes', ['--help'], { timeout: 10000, maxBuffer: 256 * 1024 }, (err, stdout) => {
+            if (err && (err as NodeJS.ErrnoException).code === 'ENOENT') {
+                return res.json({ installed: false });
+            }
+            const firstLine = String(stdout || '').split('\n').find((l) => l.trim()) || '';
+            res.json({ installed: true, firstLine: firstLine.slice(0, 200) });
+        });
+    });
 
     if (process.env.NODE_ENV !== "production") {
         const { createServer: createViteServer } = await import('vite');

@@ -63,6 +63,8 @@ export const allSegments = [
             { id: 'architecture_lab', label: 'Architecture Lab', icon: Layout, color: 'bg-indigo-600', desc: 'System Blueprints' },
             { id: 'shadow_broker_vault', label: 'Shadow Vault', icon: ShieldAlert, color: 'bg-rose-600', desc: 'Encrypted Records' },
             { id: 'idroid_guide', label: 'iDroid Guide', icon: Smartphone, color: 'bg-slate-700', desc: 'Unofficial compatibility check' },
+            { id: 'antigravity_lab', label: 'Antigravity Agent', icon: Bot, color: 'bg-violet-600', desc: 'Google Antigravity SDK' },
+            { id: 'hermes_lab', label: 'Hermes Agent', icon: Terminal, color: 'bg-slate-800', desc: 'Nous Research setup' },
             { id: 'hardware_firmware_lab', label: 'Hardware Lab', icon: Microchip, color: 'bg-amber-500', desc: 'Firmware & I/O' },
             { id: 'cyber_security_lab', label: 'Security Lab', icon: Shield, color: 'bg-red-600', desc: 'Ethical Hacking' },
             { id: 'electronics_lab', label: 'Electronics Lab', icon: Cpu, color: 'bg-amber-600', desc: 'Circuit Design' },
