@@ -1,9 +1,9 @@
 import React, { useState } from 'react';
-import { Search, BarChart2, ShieldAlert, Zap, Target } from 'lucide-react';
+import { Search, BarChart2, ShieldAlert, Target } from 'lucide-react';
 
 const CompetitorXRay: React.FC = () => {
     const [competitorUrl, setCompetitorUrl] = useState('');
-    const [analysis, setAnalysis] = useState<any>(null);
+    const [analysis, setAnalysis] = useState<{ strengths: string[]; weaknesses: string[]; opportunity: string } | null>(null);
     const [loading, setLoading] = useState(false);
 
     const handleAnalyze = () => {

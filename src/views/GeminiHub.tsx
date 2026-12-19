@@ -1,7 +1,13 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { 
-    Sparkles, Layers, Zap, ArrowRight, Shapes, Search as SearchIcon
+import {
+  Sparkles,
+  Layers,
+  Zap,
+  ArrowRight,
+  Shapes,
+  Search as SearchIcon,
+  Brain,
 } from 'lucide-react';
 
 interface Feature {

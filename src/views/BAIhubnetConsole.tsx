@@ -2,7 +2,7 @@ import React, { useState, useMemo } from 'react';
 import { 
     BrainCircuit, Target, Database, GitBranch, Rocket, 
     FileSpreadsheet, Fish, Video, Film, ShieldCheck, 
-    Terminal, LayoutGrid, Sparkles, Box, Router, Cpu
+    Terminal, Sparkles, Box, Router, Cpu
 } from 'lucide-react';
 import PromptEngineeringToolkitView from './PromptEngineeringToolkitView';
 import ContextEngineeringHub from './ContextEngineeringHub';

@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Download, Link, Rss, Clock, CheckCircle, AlertCircle } from 'lucide-react';
+import { Download, Rss, Clock, CheckCircle } from 'lucide-react';
 
 const VidBeeDownloader: React.FC = () => {
     const [url, setUrl] = useState('');

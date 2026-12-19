@@ -1,7 +1,6 @@
 import React from 'react';
 import { aiComparisons } from '../data/aiComparisons';
 import Layout from '../components/Layout';
-import { motion } from 'motion/react';
 import { Check, X, Star } from 'lucide-react';
 
 const AIComparisonsLab: React.FC = () => {

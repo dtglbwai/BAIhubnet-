@@ -1,5 +1,5 @@
 import React from 'react';
-import { Video, DollarSign, TrendingUp, Users } from 'lucide-react';
+import { Video, DollarSign } from 'lucide-react';
 
 const VideopreneurHub: React.FC = () => (
     <div className="p-6 space-y-6">

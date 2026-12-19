@@ -1,10 +1,18 @@
 import React from 'react';
 import { motion } from 'motion/react';
-import { 
-    Activity, Pill, 
-    Users, Search, 
-    ArrowRight, HeartPulse, Microscope,
-    Smartphone, Globe, ShieldCheck, Zap
+import {
+  Activity,
+  Pill,
+  Users,
+  Search,
+  ArrowRight,
+  HeartPulse,
+  Microscope,
+  Smartphone,
+  Globe,
+  ShieldCheck,
+  Zap,
+  Star,
 } from 'lucide-react';
 
 interface HealthTool {

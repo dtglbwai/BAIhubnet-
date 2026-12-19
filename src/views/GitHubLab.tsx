@@ -709,7 +709,7 @@ const GitHubLab: React.FC = () => {
                                         {input.type === 'text' && (
                                             <input
                                                 type="text"
-                                                value={sandboxInputs[input.name] || ''}
+                                                value={String(sandboxInputs[input.name] ?? '')}
                                                 onChange={(e) => setSandboxInputs(prev => ({ ...prev, [input.name]: e.target.value }))}
                                                 placeholder={input.placeholder || 'Enter value...'}
                                                 className="w-full bg-slate-900 border border-slate-800 rounded-xl px-4 py-3 text-sm font-bold text-white focus:outline-none focus:ring-2 focus:ring-blue-500"
@@ -719,7 +719,7 @@ const GitHubLab: React.FC = () => {
                                         {input.type === 'number' && (
                                             <input
                                                 type="number"
-                                                value={sandboxInputs[input.name] || ''}
+                                                value={String(sandboxInputs[input.name] ?? '')}
                                                 onChange={(e) => setSandboxInputs(prev => ({ ...prev, [input.name]: e.target.value }))}
                                                 placeholder={input.placeholder || '0'}
                                                 className="w-full bg-slate-900 border border-slate-800 rounded-xl px-4 py-3 text-sm font-bold text-white focus:outline-none focus:ring-2 focus:ring-blue-500"
@@ -728,7 +728,7 @@ const GitHubLab: React.FC = () => {
 
                                         {input.type === 'select' && (
                                             <select
-                                                value={sandboxInputs[input.name] || ''}
+                                                value={String(sandboxInputs[input.name] ?? '')}
                                                 onChange={(e) => setSandboxInputs(prev => ({ ...prev, [input.name]: e.target.value }))}
                                                 className="w-full bg-slate-900 border border-slate-800 rounded-xl px-4 py-3 text-sm font-bold text-white focus:outline-none focus:ring-2 focus:ring-blue-500"
                                             >
@@ -743,7 +743,7 @@ const GitHubLab: React.FC = () => {
                                             <label className="flex items-center space-x-3 cursor-pointer">
                                                 <input
                                                     type="checkbox"
-                                                    checked={sandboxInputs[input.name] || false}
+                                                    checked={Boolean(sandboxInputs[input.name])}
                                                     onChange={(e) => setSandboxInputs(prev => ({ ...prev, [input.name]: e.target.checked }))}
                                                     className="w-5 h-5 bg-slate-900 border border-slate-800 text-blue-600 rounded focus:ring-0"
                                                 />

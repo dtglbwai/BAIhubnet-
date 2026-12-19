@@ -1,10 +1,20 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { 
-    Calendar, FileText, Workflow, Zap, Sparkles, 
-    CheckCircle2, 
-    ArrowRight, ChevronRight, Settings, Bell,
-    Layout, Cpu, Target
+import {
+  Calendar,
+  FileText,
+  Workflow,
+  Zap,
+  Sparkles,
+  CheckCircle2,
+  ArrowRight,
+  ChevronRight,
+  Settings,
+  Bell,
+  Layout,
+  Cpu,
+  Target,
+  Coffee,
 } from 'lucide-react';
 
 interface ProductivityTool {

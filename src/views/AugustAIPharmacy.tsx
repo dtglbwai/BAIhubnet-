@@ -1,13 +1,24 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { 
-    Stethoscope, Pill, MessageSquare, 
-    Calendar, Shield, Activity, 
-    ArrowUpRight, Plus, 
-    FileText, 
-    Heart, Thermometer, Brain, 
-    Clock, CheckCircle2,
-    AlertCircle, Microscope
+import {
+  Stethoscope,
+  Pill,
+  MessageSquare,
+  Calendar,
+  Shield,
+  Activity,
+  ArrowUpRight,
+  Plus,
+  FileText,
+  Heart,
+  Thermometer,
+  Brain,
+  Clock,
+  CheckCircle2,
+  AlertCircle,
+  Microscope,
+  RefreshCcw,
+  Target,
 } from 'lucide-react';
 
 const AugustAIPharmacy: React.FC = () => {

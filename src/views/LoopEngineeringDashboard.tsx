@@ -1,17 +1,17 @@
 import React, { useState, useEffect } from 'react';
-import { Bot, GitBranch, Cpu, Zap, Database, CheckCircle, Clock, Search, Link2 } from 'lucide-react';
+import { Bot, Cpu, Database, CheckCircle, Search, Link2 } from 'lucide-react';
 import { collection, doc, setDoc, onSnapshot, query, orderBy } from 'firebase/firestore';
 import { db } from '../lib/firebase';
 
 const LoopEngineeringDashboard: React.FC = () => {
-    const [stateMemory, setStateMemory] = useState<any[]>([]);
+    const [stateMemory, setStateMemory] = useState<{ id: string; type: string; content: string }[]>([]);
     const [draft, setDraft] = useState('');
 
     useEffect(() => {
         const q = query(collection(db, 'loop_state'), orderBy('timestamp', 'desc'));
         const unsubscribe = onSnapshot(q, (snapshot) => {
             const data = snapshot.docs.map(doc => ({ id: doc.id, ...doc.data() }));
-            setStateMemory(data);
+            setStateMemory(data as { id: string; type: string; content: string }[]);
         });
         return unsubscribe;
     }, []);

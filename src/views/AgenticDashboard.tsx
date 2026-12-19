@@ -1,10 +1,16 @@
 import React, { useState } from 'react';
+
+interface AgentResponse {
+    thought?: string;
+    plan?: string[];
+    autonomousResponse?: string;
+}
 import { Bot, Send, Zap, BookOpen, Clock } from 'lucide-react';
 import { logInteraction } from '../lib/logService';
 
 const AgenticDashboard: React.FC = () => {
     const [task, setTask] = useState('');
-    const [response, setResponse] = useState<Record<string, unknown> | null>(null);
+    const [response, setResponse] = useState<AgentResponse | null>(null);
     const [loading, setLoading] = useState(false);
 
     const recipes = [

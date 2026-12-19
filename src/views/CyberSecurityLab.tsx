@@ -1,12 +1,24 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { 
-    Shield, ShieldAlert, ShieldCheck, 
-    Terminal, Lock, 
-    Activity, Eye, AlertTriangle,
-    Flag, BookOpen, Globe, Fingerprint,
-    Database, Zap, UserCheck,
-    BarChart3, FileSearch
+import {
+  Shield,
+  ShieldAlert,
+  ShieldCheck,
+  Terminal,
+  Lock,
+  Activity,
+  Eye,
+  AlertTriangle,
+  Flag,
+  BookOpen,
+  Globe,
+  Fingerprint,
+  Database,
+  Zap,
+  UserCheck,
+  BarChart3,
+  FileSearch,
+  ArrowUpRight,
 } from 'lucide-react';
 
 const CyberSecurityLab: React.FC = () => {

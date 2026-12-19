@@ -1,11 +1,23 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { 
-    TrendingUp, Shield, Activity, 
-    ArrowUpRight, ArrowDownRight, 
-    Cpu, Globe, Play, Pause, 
-    RefreshCcw, Wallet, 
-    Brain, Layers, Lock, Search, Terminal
+import {
+  TrendingUp,
+  Shield,
+  Activity,
+  ArrowUpRight,
+  ArrowDownRight,
+  Cpu,
+  Globe,
+  Play,
+  Pause,
+  RefreshCcw,
+  Wallet,
+  Brain,
+  Layers,
+  Lock,
+  Search,
+  Terminal,
+  Settings,
 } from 'lucide-react';
 import { 
     XAxis, YAxis, CartesianGrid, 

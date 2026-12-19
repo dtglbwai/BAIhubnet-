@@ -2,7 +2,6 @@ import React from 'react';
 import { notebookLM } from '../data/notebookLM';
 import Layout from '../components/Layout';
 import { motion } from 'motion/react';
-import { BookOpenText } from 'lucide-react';
 
 const NotebookLMLab: React.FC = () => {
     return (

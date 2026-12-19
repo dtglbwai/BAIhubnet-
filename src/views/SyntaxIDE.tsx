@@ -62,6 +62,7 @@ export const NeuralInterface: React.FC = () => {
 };`;
 
     const [codeLines] = useState(codeContent.split('\n'));
+    const [diffLines, setDiffLines] = useState<number[]>([]);
 
     const handleApplyChanges = () => {
         setIsGenerating(true);

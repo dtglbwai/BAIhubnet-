@@ -1,7 +1,22 @@
 import React, { useState } from 'react';
-import { 
-    Bot, Zap, Brain, Cpu, Code2, Sparkles, 
-    FileText, Calendar, Package, TrendingUp, Users, DollarSign, Briefcase, ShieldCheck, Terminal, Palette
+import {
+  Bot,
+  Zap,
+  Brain,
+  Cpu,
+  Code2,
+  Sparkles,
+  FileText,
+  Calendar,
+  Package,
+  TrendingUp,
+  Users,
+  DollarSign,
+  Briefcase,
+  ShieldCheck,
+  Terminal,
+  Palette,
+  MessageSquare,
 } from 'lucide-react';
 
 // Consolidated Components

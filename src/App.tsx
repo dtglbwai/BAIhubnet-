@@ -11,7 +11,7 @@ import {
     Cloud, Fish, Compass, Globe, Wrench, Map as LucideMap, Package,
     Users, User, Link2, ShieldAlert, Fingerprint,
     Microchip, BookOpen, Code, Database, FileSpreadsheet,
-    Calculator, Award, CheckCircle, Download, Play, Send, GitBranch, Rocket, BrainCircuit,
+    Calculator, Award, CheckCircle, Download, Play, Send, BrainCircuit,
     ChevronDown, ChevronLeft, ChevronRight, LayoutDashboard
 } from 'lucide-react';
 
@@ -752,7 +752,6 @@ const App: React.FC = () => {
         'wifi_sensing_lab': <WiFiSensingLab />,
         'httpsms_gateway_lab': <HttpSmsGatewayLab />,
         'glm5_engine': <GLM5Engine />,
-        'notebook_lm_lab': <NotebookLMLab />,
         'agentic_productivity_hub': <AgenticProductivityHub />,
         'ai_stack_lab': <AIStackLab />
     };

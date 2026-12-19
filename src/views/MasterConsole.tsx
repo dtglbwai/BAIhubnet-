@@ -26,7 +26,7 @@ const MasterConsole: React.FC<{ setView: (view: View) => void }> = ({ setView })
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {tools.map(tool => (
-            <button key={tool.id} onClick={() => setView(tool.id)} className="text-left bg-white p-6 rounded-3xl border border-slate-100 shadow-sm space-y-4 hover:shadow-md transition">
+            <button key={tool.id} onClick={() => setView(tool.id as View)} className="text-left bg-white p-6 rounded-3xl border border-slate-100 shadow-sm space-y-4 hover:shadow-md transition">
                 <div className={`p-4 ${tool.color} text-white rounded-2xl w-fit`}>{tool.icon}</div>
                 <h3 className="text-xl font-bold">{tool.label}</h3>
                 <p className="text-sm text-slate-500 font-medium">{tool.desc}</p>

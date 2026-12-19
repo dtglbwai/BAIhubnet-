@@ -1,8 +1,7 @@
 import React, { useState, useEffect } from 'react';
-import { doc, getDoc, setDoc, onSnapshot } from 'firebase/firestore';
+import { doc, setDoc, onSnapshot } from 'firebase/firestore';
 import { db, auth, OperationType, handleFirestoreError } from '../lib/firebase';
 import { CheckCircle, Circle, Loader2 } from 'lucide-react';
-import { motion } from 'motion/react';
 import Layout from '../components/Layout';
 
 const sections = [

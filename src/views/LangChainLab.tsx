@@ -1,7 +1,5 @@
 import React, { useState } from 'react';
-import { Bot, GitBranch, Cpu, Zap } from 'lucide-react';
-import { ChatGoogleGenerativeAI } from "@langchain/google-genai";
-import { StateGraph } from "@langchain/langgraph";
+import { Bot, Cpu } from 'lucide-react';
 
 const LangChainLab: React.FC = () => {
     const [input, setInput] = useState('');

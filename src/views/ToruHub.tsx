@@ -1,13 +1,24 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { 
-    MessageSquare, Calendar, CheckSquare, Mic, 
-    Settings, Bell, Plus, 
-    Clock, Smartphone, Globe, Shield,
-    User, Zap, 
-    Square, 
-    Calendar as CalendarIcon, 
-    CheckCircle2
+import {
+  MessageSquare,
+  Calendar,
+  CheckSquare,
+  Mic,
+  Settings,
+  Bell,
+  Plus,
+  Clock,
+  Smartphone,
+  Globe,
+  Shield,
+  User,
+  Zap,
+  Square,
+  Calendar as CalendarIcon,
+  CheckCircle2,
+  MoreVertical,
+  Hash,
 } from 'lucide-react';
 
 interface ChatMessage {
