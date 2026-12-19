@@ -1,48 +1,7 @@
 import React from 'react';
 import { motion } from 'motion/react';
-import { 
-    ArrowUpRight, Zap,
-    Terminal,
-    RefreshCcw,
-    Film,
-    Atom,
-    Workflow,
-    Shield,
-    Layout,
-    Code2,
-    Cpu,
-    Sparkles,
-    Stethoscope,
-    Pill,
-    Briefcase,
-    Flag,
-    TrendingUp,
-    Microchip,
-    HeartPulse,
-    Box,
-    Globe,
-    Wrench,
-    Link2,
-    User,
-    Users,
-    ShieldAlert,
-    Fingerprint,
-    Fish,
-    Mic2,
-    Search,
-    GraduationCap,
-    Palette,
-    Youtube,
-    Brain,
-    Package,
-    History,
-    Video,
-    Cloud,
-    Bot,
-    Smartphone
-} from 'lucide-react';
+import { ArrowUpRight, Zap, Terminal, RefreshCcw, Film, Atom, Workflow, Shield, Layout, Code2, Cpu, Sparkles, Stethoscope, Pill, Briefcase, Flag, TrendingUp, Microchip, HeartPulse, Box, Globe, Wrench, Link2, User, Users, ShieldAlert, Fingerprint, Fish, Mic2, Search, GraduationCap, Palette, Youtube, Brain, Package, History, Video, Cloud, Bot, Smartphone, Layers, Wifi, Scissors, Table, Play, Copy, Target, Link, LayoutGrid, Network, Database, BookOpen, BookOpenText, CheckCircle } from 'lucide-react';
 import { View } from '../types';
-import { Layers, Wifi, Scissors, Table, Play, Copy, Target, LayoutGrid, Network, Database, BookOpen, BookOpenText, CheckCircle, Link } from 'lucide-react';
 
 interface DashboardProps {
     setView: (view: View) => void;

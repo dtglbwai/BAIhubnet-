@@ -9,6 +9,7 @@ import { ChatPromptTemplate } from "@langchain/core/prompts";
 import { initializeApp } from 'firebase/app';
 import { getFirestore, serverTimestamp } from 'firebase/firestore';
 import firebaseConfig from './firebase-applet-config.json';
+import { createGateway, inferProvider, GatewayError, type ProviderName } from './server/gateway';
 
 // Initialize Firebase
 const app = initializeApp(firebaseConfig);
@@ -28,6 +29,12 @@ if (GEMINI_API_KEY) {
         }
     });
 }
+
+const gateway = createGateway({
+    gemini: ai ?? undefined,
+    anthropicApiKey: process.env.ANTHROPIC_API_KEY,
+    ollamaBaseUrl: process.env.OLLAMA_BASE_URL,
+});
 
 const elevenlabs = ELEVENLABS_API_KEY ? new ElevenLabsClient({
     apiKey: ELEVENLABS_API_KEY
@@ -49,6 +56,36 @@ async function startServer() {
             elevenLabsConfigured: Boolean(ELEVENLABS_API_KEY),
             uptimeSeconds: Math.round(process.uptime()),
         });
+    });
+
+    // --- MODEL GATEWAY ROUTE ---
+    const PROVIDER_NAMES: ProviderName[] = ['gemini', 'anthropic', 'ollama'];
+    app.post('/api/llm/chat', async (req, res) => {
+        try {
+            const { provider, model, system, messages, temperature, maxTokens } = req.body ?? {};
+            if (typeof model !== 'string' || !model) {
+                return res.status(400).json({ error: '"model" is required' });
+            }
+            const valid = Array.isArray(messages) && messages.every(
+                (m: { role?: unknown; content?: unknown }) =>
+                    (m.role === 'user' || m.role === 'assistant') && typeof m.content === 'string',
+            );
+            if (!valid) {
+                return res.status(400).json({ error: '"messages" must be an array of {role, content}' });
+            }
+            const providerName = provider ?? inferProvider(model);
+            if (!providerName || !PROVIDER_NAMES.includes(providerName)) {
+                return res.status(400).json({ error: 'Unknown or missing "provider"' });
+            }
+            const result = await gateway.chat(providerName, { model, system, messages, temperature, maxTokens });
+            res.json(result);
+        } catch (err: unknown) {
+            if (err instanceof GatewayError) {
+                return res.status(err.status).json({ error: err.message });
+            }
+            console.error('LLM gateway error:', err);
+            res.status(500).json({ error: 'Failed to generate response' });
+        }
     });
 
     // --- AGENT API ROUTE ---
@@ -124,17 +161,15 @@ Aesthetics: Professional, highly technical, and decisive.`],
             const { product, description } = req.body;
             if (!ai) return res.status(500).json({ error: 'AI Client not initialized' });
 
-            const result = await ai.models.generateContent({
+            const result = await gateway.chat('gemini', {
                 model: "gemini-3.5-flash",
-                contents: [{ role: 'user', parts: [{ text: `Generate 3 high-converting ad copy variations for a product named "${product}" with description: "${description}".
+                messages: [{ role: 'user', content: `Generate 3 high-converting ad copy variations for a product named "${product}" with description: "${description}".
                 For each variation, include:
                 - Headline (short and catchy)
                 - Body copy (persuasive, focusing on benefits)
                 - Call to Action
-                Make them platform-agnostic but highly professional.` }] }],
-                config: {
-                    systemInstruction: "You are an expert copywriter. Output high-converting, persuasive ad copy.",
-                }
+                Make them platform-agnostic but highly professional.` }],
+                system: "You are an expert copywriter. Output high-converting, persuasive ad copy.",
             });
 
             res.json({ adCopy: result.text });
@@ -268,11 +303,10 @@ Aesthetics: Professional, highly technical, and decisive.`],
             const { message, context } = req.body;
             if (!ai) return res.status(500).json({ error: 'AI Client not initialized' });
 
-            const response = await ai.models.generateContent({
+            const response = await gateway.chat('gemini', {
                 model: "gemini-3.5-flash",
-                contents: [{ role: 'user', parts: [{ text: message }] }],
-                config: {
-                    systemInstruction: `You are Kimi K2.7, an advanced AI reasoning console part of the BAI HubNet. 
+                messages: [{ role: 'user', content: message }],
+                system: `You are Kimi K2.7, an advanced AI reasoning console part of the BAI HubNet. 
                     Your core strengths are:
                     1. Expert synthesis of complex data.
                     2. Long-context logical reasoning.
@@ -282,7 +316,6 @@ Aesthetics: Professional, highly technical, and decisive.`],
                     When providing code, ensure it is optimized and secure. 
                     If context is provided, treat it as part of your active long-memory.
                     ${context ? `Active Context: ${context}` : ''}`,
-                },
             });
 
             res.json({ text: response.text });
@@ -531,12 +564,10 @@ Aesthetics: Professional, highly technical, and decisive.`],
             const { toolName } = req.body;
             if (!ai) return res.status(500).json({ error: 'AI Client not initialized' });
 
-            const result = await ai.models.generateContent({
+            const result = await gateway.chat('gemini', {
                 model: "gemini-3.5-flash",
-                contents: [{ role: 'user', parts: [{ text: `Explain what the tool/feature "${toolName}" from the Google AI Stack does in a simple, professional, and helpful way.` }] }],
-                config: {
-                    systemInstruction: "You are a clear and concise AI technical explainer. Provide helpful, accurate, and professional explanations."
-                }
+                messages: [{ role: 'user', content: `Explain what the tool/feature "${toolName}" from the Google AI Stack does in a simple, professional, and helpful way.` }],
+                system: "You are a clear and concise AI technical explainer. Provide helpful, accurate, and professional explanations.",
             });
             
             res.json({ explanation: result.text });

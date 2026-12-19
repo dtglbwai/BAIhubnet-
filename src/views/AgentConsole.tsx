@@ -1,9 +1,15 @@
 import React, { useState } from 'react';
+
+interface AgentResult {
+    thought?: string;
+    plan?: string[];
+    autonomousResponse?: string;
+}
 import { Brain, Zap, Send } from 'lucide-react';
 
 const AgentConsole: React.FC = () => {
     const [task, setTask] = useState('');
-    const [result, setResult] = useState<{ thought?: string; plan?: string[]; autonomousResponse?: string } | null>(null);
+    const [result, setResult] = useState<AgentResult | null>(null);
     const [loading, setLoading] = useState(false);
 
     const handleExecute = async () => {

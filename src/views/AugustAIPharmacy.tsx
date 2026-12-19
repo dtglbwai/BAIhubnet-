@@ -1,15 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { 
-    Stethoscope, Pill, MessageSquare, 
-    Calendar, Shield, Activity, 
-    ArrowUpRight, Plus, 
-    FileText, 
-    Heart, Thermometer, Brain, 
-    Clock, CheckCircle2,
-    AlertCircle, Microscope
-} from 'lucide-react';
-import { RefreshCcw, Target } from 'lucide-react';
+import { Stethoscope, Pill, MessageSquare, Calendar, Shield, Activity, ArrowUpRight, Plus, FileText, Heart, Thermometer, Brain, Clock, CheckCircle2, AlertCircle, Microscope, RefreshCcw, Target } from 'lucide-react';
 
 const AugustAIPharmacy: React.FC = () => {
     const [activeTab, setActiveTab] = useState<'consult' | 'pharmacy' | 'records' | 'settings'>('consult');

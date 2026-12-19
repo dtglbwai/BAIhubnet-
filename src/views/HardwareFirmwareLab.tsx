@@ -1,14 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { 
-    Cpu, Zap, 
-    Activity, RefreshCcw, 
-    Download, Upload, Shield, 
-    ChevronRight, Terminal, 
-    Layers, Microchip, Binary, 
-    Database, Radio, Wifi
-} from 'lucide-react';
-import { Settings } from 'lucide-react';
+import { Cpu, Zap, Activity, RefreshCcw, Download, Upload, Shield, ChevronRight, Terminal, Layers, Microchip, Binary, Database, Radio, Wifi, Settings } from 'lucide-react';
 
 interface HardwareProfile {
     id: string;

@@ -1,6 +1,19 @@
 import React, { useState, useRef } from 'react';
 import { motion, AnimatePresence, Reorder } from 'motion/react';
-import { Video, FileText, Settings, Sparkles, Network, PanelsTopLeft, Film, TrendingUp, Search, Bot, Cpu, Brain, Terminal, Youtube, Zap, Activity, Mic, Mic2, Type, PenTool, Music, Star, Moon, Shapes, Image as ImageIcon, Eye, Scroll, Paintbrush, MessageSquare, Palette, Atom, Workflow, Code2, ShieldCheck, Shield, Layout, Target, Layers, Scale, Stethoscope, Pill, Car, Truck, Telescope, Briefcase, Flag, Megaphone, HeartPulse, Github, Landmark, GraduationCap, Scissors, LayoutGrid, Cloud, Fish, Compass, Globe, Wrench, Map as LucideMap, Package, Users, User, Link2, ShieldAlert, Fingerprint, Microchip, BookOpen, Code, Database, FileSpreadsheet, Calculator, Award, CheckCircle, Download, Play, Send, BrainCircuit, ChevronDown, ChevronLeft, ChevronRight, LayoutDashboard } from 'lucide-react';
+import { 
+    Video, FileText, Settings, 
+    Sparkles, Network, PanelsTopLeft, Film, TrendingUp,
+    Search, Bot, Cpu, Brain, Terminal, Youtube,
+    Zap, Activity, Mic, Mic2, Type, PenTool, Music, Star, Moon,
+    Shapes, Image as ImageIcon, Eye, Scroll, Paintbrush,
+    MessageSquare, Palette, Atom, Workflow, Code2, ShieldCheck, Shield,
+    Layout, Target, Layers, Scale, Stethoscope, Pill, Car, Truck, Telescope, Briefcase, Flag, Megaphone, HeartPulse, Github, Landmark, GraduationCap, Scissors, LayoutGrid,
+    Cloud, Fish, Compass, Globe, Wrench, Map as LucideMap, Package,
+    Users, User, Link2, ShieldAlert, Fingerprint,
+    Microchip, BookOpen, Code, Database, FileSpreadsheet,
+    Calculator, Award, CheckCircle, Download, Play, Send, BrainCircuit,
+    ChevronDown, ChevronLeft, ChevronRight, LayoutDashboard
+} from 'lucide-react';
 
 // Components
 import Dashboard from './views/Dashboard';

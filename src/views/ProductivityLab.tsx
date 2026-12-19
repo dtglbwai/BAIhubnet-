@@ -1,12 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { 
-    Calendar, FileText, Workflow, Zap, Sparkles, 
-    CheckCircle2, 
-    ArrowRight, ChevronRight, Settings, Bell,
-    Layout, Cpu, Target
-} from 'lucide-react';
-import { Coffee } from 'lucide-react';
+import { Calendar, FileText, Workflow, Zap, Sparkles, CheckCircle2, ArrowRight, ChevronRight, Settings, Bell, Layout, Cpu, Target, Coffee } from 'lucide-react';
 
 interface ProductivityTool {
     id: string;

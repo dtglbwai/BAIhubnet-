@@ -12,7 +12,8 @@
     "start": "node --env-file-if-exists=.env.local dist/server.cjs",
     "harden:preview": "npx -y bla-agents@3.10.9 harden . --intensity balanced --dry-run",
     "harden:apply": "npm run build && NODE_OPTIONS=--max-old-space-size=3072 npx -y bla-agents@3.10.9 harden . --intensity balanced --apply",
-    "harden:restore": "NODE_OPTIONS=--max-old-space-size=3072 npx -y bla-agents@3.10.9 harden . --restore"
+    "harden:restore": "NODE_OPTIONS=--max-old-space-size=3072 npx -y bla-agents@3.10.9 harden . --restore",
+    "test": "node --import tsx --test \"server/**/*.test.ts\""
   },
   "dependencies": {
     "@eslint/js": "^10.0.1",

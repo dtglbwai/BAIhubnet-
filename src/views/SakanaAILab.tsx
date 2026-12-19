@@ -1,12 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { 
-    Fish, GitMerge, Sparkles, 
-    Binary, Microscope, Terminal, Layers,
-    Zap, Activity, Search, BookOpen,
-    ArrowRight, Share2, Play, RefreshCcw
-} from 'lucide-react';
-import { Globe } from 'lucide-react';
+import { Fish, GitMerge, Sparkles, Binary, Microscope, Terminal, Layers, Zap, Activity, Search, BookOpen, ArrowRight, Share2, Play, RefreshCcw, Globe } from 'lucide-react';
 
 interface ResearchPaper {
     id: string;

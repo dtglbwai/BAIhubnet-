@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
-import { ShieldCheck, Lock, Database, UserCheck, AlertTriangle, Globe, Play, Search } from 'lucide-react';
-import { Terminal } from 'lucide-react';
+import { ShieldCheck, Lock, Database, UserCheck, AlertTriangle, Globe, Play, Search, Terminal } from 'lucide-react';
 
 const AISecurityAuditor: React.FC = () => {
     const [code, setCode] = useState('');

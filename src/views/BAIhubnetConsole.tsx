@@ -1,5 +1,9 @@
 import React, { useState, useMemo } from 'react';
-import { BrainCircuit, Target, Database, GitBranch, Rocket, FileSpreadsheet, Fish, Video, Film, ShieldCheck, Terminal, Sparkles, Box, Router, Cpu } from 'lucide-react';
+import { 
+    BrainCircuit, Target, Database, GitBranch, Rocket, 
+    FileSpreadsheet, Fish, Video, Film, ShieldCheck, 
+    Terminal, Sparkles, Box, Router, Cpu
+} from 'lucide-react';
 import PromptEngineeringToolkitView from './PromptEngineeringToolkitView';
 import ContextEngineeringHub from './ContextEngineeringHub';
 import LoopEngineeringDashboard from './LoopEngineeringDashboard';

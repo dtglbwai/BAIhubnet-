@@ -1,17 +1,10 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { 
-    TrendingUp, Shield, Activity, 
-    ArrowUpRight, ArrowDownRight, 
-    Cpu, Globe, Play, Pause, 
-    RefreshCcw, Wallet, 
-    Brain, Layers, Lock, Search, Terminal
-} from 'lucide-react';
+import { TrendingUp, Shield, Activity, ArrowUpRight, ArrowDownRight, Cpu, Globe, Play, Pause, RefreshCcw, Wallet, Brain, Layers, Lock, Search, Terminal, Settings } from 'lucide-react';
 import { 
     XAxis, YAxis, CartesianGrid, 
     Tooltip, ResponsiveContainer, AreaChart, Area 
 } from 'recharts';
-import { Settings } from 'lucide-react';
 
 const mockChartData = Array.from({ length: 20 }, (_, i) => ({
     time: `${i}:00`,

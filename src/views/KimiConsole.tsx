@@ -291,8 +291,8 @@ const KimiConsole: React.FC = () => {
                                                 <Markdown 
                                                     remarkPlugins={[remarkGfm]}
                                                     components={{
-                                                        code(props: React.ComponentPropsWithoutRef<'code'>) {
-                                                            const { children, className } = props;
+                                                        code(props: React.ComponentProps<'code'>) {
+                                                            const { children, className, ...rest } = props;
                                                             const match = /language-(\w+)/.exec(className || '');
                                                             return match ? (
                                                                 <div className="rounded-2xl overflow-hidden my-6 shadow-2xl border border-white/10">
@@ -305,7 +305,8 @@ const KimiConsole: React.FC = () => {
                                                                         language={match[1]}
                                                                         PreTag="div"
                                                                         customStyle={{ margin: 0, padding: '1.5rem', fontSize: '12px' }}
-                                                                                                                                            >
+                                                                        {...(rest as Record<string, unknown>)}
+                                                                    >
                                                                         {String(children).replace(/\n$/, '')}
                                                                     </SyntaxHighlighter>
                                                                 </div>
